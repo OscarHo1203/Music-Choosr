@@ -1,0 +1,16 @@
+{
+  "sourceFile": "main.c",
+  "updatedAt": 1796646951754,
+  "cases": [
+    {
+      "id": "custom-1",
+      "label": "Custom 1",
+      "kind": "custom",
+      "order": 0,
+      "inputFile": "custom-1.in",
+      "expectedFile": "custom-1.out",
+      "createdAt": 1796646951754,
+      "updatedAt": 1796646951754
+    }
+  ]
+}
