@@ -46,7 +46,7 @@ int main(){
                 break;
             case 6:
                 system("cls");
-                
+                openPlaylist();
                 break;
             case 7:
                 isRunning = 0;
