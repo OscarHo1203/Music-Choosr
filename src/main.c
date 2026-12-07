@@ -10,7 +10,8 @@ int main(){
         printf("3. Can You Hear The Music - Ludwig Goransson\n");
         printf("4. Time - Hans Zimmer\n");
         printf("5. Holocaust Honey - Daniel Lopatin\n");
-        printf("6. Exit\n");
+        printf("6. Playlist viewer\n");
+        printf("7. Exit\n");
         printf("Choice: ");
         int choice;
         scanf("%d", &choice);
@@ -33,6 +34,16 @@ int main(){
                 system("start https://youtu.be/Necs0M04coI");
                 break;
             case 6:
+                system("cls");
+                char link_playlist[1000000];
+                char command[1000000];
+                printf("PLAYLIST VIEWER\n");
+                printf("Enter the link of the playlist: ");//get the link
+                scanf("%[^\n]", link_playlist);
+                snprintf(command, sizeof(command), "start %s", link_playlist);
+                system(command);
+                break;
+            case 7:
                 isRunning = 0;
                 break;
             default:
