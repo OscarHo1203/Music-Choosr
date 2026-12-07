@@ -1,8 +1,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 void openPlaylist(){
-    char link_playlist[1000000];
-    char command[1000000];
+    char link_playlist[2100];
+    char command[2100];
     printf("PLAYLIST VIEWER\n");
     printf("Enter the link of the playlist: ");//get the link
     scanf("%[^\n]", link_playlist);
