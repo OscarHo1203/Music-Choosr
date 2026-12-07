@@ -1,5 +1,16 @@
 #include <stdio.h>
 #include <stdlib.h>
+void openPlaylist(){
+    char link_playlist[1000000];
+    char command[1000000];
+    printf("PLAYLIST VIEWER\n");
+    printf("Enter the link of the playlist: ");//get the link
+    scanf("%[^\n]", link_playlist);
+    snprintf(command, sizeof(command), "start %s", link_playlist);
+    //Explanation: Makes the command string to be used according to the maximum
+    //  size of the command string, with added link to any PLAYLIST.
+    system(command);
+}
 
 int main(){
     int isRunning = 1;
@@ -35,13 +46,7 @@ int main(){
                 break;
             case 6:
                 system("cls");
-                char link_playlist[1000000];
-                char command[1000000];
-                printf("PLAYLIST VIEWER\n");
-                printf("Enter the link of the playlist: ");//get the link
-                scanf("%[^\n]", link_playlist);
-                snprintf(command, sizeof(command), "start %s", link_playlist);
-                system(command);
+                
                 break;
             case 7:
                 isRunning = 0;
